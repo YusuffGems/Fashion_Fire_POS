@@ -11,7 +11,7 @@
     "test": "node --test tests/pos.test.mjs"
   },
   "dependencies": {
-    "firebase": "11.0.2",
+    "firebase": "^11.10.0",
     "firebase-admin": "13.0.1",
     "html5-qrcode": "2.3.8",
     "jspdf": "2.5.2",
