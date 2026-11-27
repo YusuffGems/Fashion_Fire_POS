@@ -1,0 +1,19 @@
+{
+  "name": "Fashion Fire — POS & Stock Manager",
+  "short_name": "Fashion Fire",
+  "description": "Billing, Barcode Scanner, Stock Alerts, Customer Mobiles & Daily Profit Manager",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09090b",
+  "theme_color": "#ef3207",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
